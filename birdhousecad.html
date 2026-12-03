@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BirdHouseCAD — Sydney Murphy</title>
+  <meta name="description" content="BirdHouseCAD is Sydney Murphy's concept home design tool: describe a house or drag the walls, get a measured floor plan and 3D model, and export a stamped concept plan set, DXF and IFC. Founded in 2026." />
+  <meta name="author" content="Sydney Murphy" />
+  <meta property="og:title" content="BirdHouseCAD — Founded by Sydney Murphy" />
+  <meta property="og:description" content="CAD for people who have never opened CAD. Describe the house, drag the walls, export a stamped concept plan set." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="index.html" class="nav-logo">Sydney Murphy</a>
+    <div class="nav-right">
+      <ul class="nav-links">
+        <li><a href="business-analytics.html">Analytics &amp; Product</a></li>
+        <li><a href="statusbird.html">StatusBird</a></li>
+        <li><a href="positionbird.html">PositionBird</a></li>
+        <li><a href="birdhousecad.html" class="active">BirdHouseCAD</a></li>
+        <li><a href="sensa-wellness.html">Sensa Wellness</a></li>
+        <li><a href="investing-update.html">Investing</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-social">
+        <a href="https://www.linkedin.com/in/sydney-murphy-statusbird" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="business-analytics.html">Analytics &amp; Product</a>
+    <a href="statusbird.html">StatusBird</a>
+    <a href="positionbird.html">PositionBird</a>
+    <a href="birdhousecad.html">BirdHouseCAD</a>
+    <a href="sensa-wellness.html">Sensa Wellness</a>
+    <a href="investing-update.html">Investing</a>
+    <a href="contact.html">Contact</a>
+    <div class="mobile-social">
+      <a href="https://www.linkedin.com/in/sydney-murphy-statusbird" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+  </div>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="page-hero-bg" style="background: radial-gradient(ellipse at 50% 0%, rgba(201,168,76,0.25) 0%, rgba(13,13,13,0) 65%);"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <div class="brand-logo hero-brand-logo"><img src="images/logo-birdhousecad.svg" alt="BirdHouseCAD logo" /></div>
+      <h1>BirdHouseCAD</h1>
+      <p class="page-hero-sub">Founder &middot; 2026 &ndash; present</p>
+    </div>
+  </div>
+
+  <!-- INTRO -->
+  <section>
+    <div class="container">
+      <h2 class="section-title">CAD for people who have never opened CAD.</h2>
+      <div class="section-divider"></div>
+      <p class="un-intro">
+        BirdHouseCAD is the concept home design tool I founded in 2026. You describe the house you want, or drag
+        the walls into place yourself, and it gives you a measured floor plan and a 3D study model you can walk
+        through. When the design is ready, it exports a stamped concept plan set as a PDF, plus DXF, IFC, OBJ, and
+        glTF files that an architect or builder can open directly.
+      </p>
+      <p class="un-intro">
+        The idea is to put a real drawing in a homeowner's hands before the first architect meeting. Designing is
+        free and needs no account. A single $39 payment unlocks every export format on one project, with no
+        subscription behind it. Every sheet carries a stamp that says what it is: concept design, not construction
+        documents.
+      </p>
+      <p class="un-intro">
+        I own the whole product: the geometry engine that turns a description into walls, rooms, doors, and windows;
+        the whole-house model across up to three storeys; elevations, sections, sun studies, and the walkthrough;
+        the plan-set layout and the CAD and BIM exporters; and the pricing and positioning. BirdHouseCAD is operated
+        by StatusBird LLC alongside the rest of my products.
+      </p>
+      <a class="btn" href="https://birdhousecad.com/" target="_blank" style="font-size:0.8rem; padding:0.75rem 1.75rem;">
+        <i class="fas fa-arrow-up-right-from-square"></i> Visit BirdHouseCAD.com
+      </a>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="about-section">
+    <div class="container">
+      <h2 class="section-title">What BirdHouseCAD Does</h2>
+      <div class="section-divider"></div>
+      <div class="projects-grid">
+        <div class="project-card">
+          <h3><i class="fas fa-pen-ruler" style="color:var(--accent); margin-right:0.5rem;"></i>Describe or Draw</h3>
+          <p>Type what you want, from a three-bedroom bungalow to a two-storey house with a garage, and get a floor plan to start from. Or drag the walls yourself in a browser editor built for first-timers.</p>
+        </div>
+        <div class="project-card">
+          <h3><i class="fas fa-cube" style="color:var(--accent); margin-right:0.5rem;"></i>Whole-House 3D Model</h3>
+          <p>One to three storeys, furnished and clad, with elevations, a section, a sun study, and a first-person walkthrough so the plan reads as a house rather than a diagram.</p>
+        </div>
+        <div class="project-card">
+          <h3><i class="fas fa-file-export" style="color:var(--accent); margin-right:0.5rem;"></i>Stamped Plan Set and CAD Exports</h3>
+          <p>A dimensioned PDF plan set with a title block and a door and window schedule, DXF with standard layer names, IFC 4 for BIM, and OBJ and glTF 3D models.</p>
+        </div>
+        <div class="project-card">
+          <h3><i class="fas fa-tag" style="color:var(--accent); margin-right:0.5rem;"></i>Free to Design, $39 Once</h3>
+          <p>Unlimited single-level design with no card and no account. One payment unlocks every export and the upper storeys on a project, forever. Nothing to cancel.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="text-align:center;">
+    <div class="container">
+      <h2 class="section-title" style="text-align:center;">Live and in production</h2>
+      <div class="section-divider center"></div>
+      <p class="un-intro" style="margin-left:auto; margin-right:auto; text-align:center;">
+        BirdHouseCAD is live at birdhousecad.com with six finished starter houses you can open and edit for free.
+        It is the third company I have founded after <a href="statusbird.html" style="color:var(--accent);">StatusBird</a> and
+        <a href="positionbird.html" style="color:var(--accent);">PositionBird</a>.
+      </p>
+      <div style="display:flex; flex-wrap:wrap; gap:1rem; justify-content:center;">
+        <a class="btn" href="https://birdhousecad.com/" target="_blank" style="font-size:0.85rem; padding:0.85rem 2.25rem;">
+          <i class="fas fa-arrow-up-right-from-square"></i> Explore BirdHouseCAD.com
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="quote-section">
+    <div class="container">
+      <blockquote>
+        "We shape our buildings; thereafter they shape us."
+        <cite>— Winston Churchill</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p class="footer-quote">"It is those who are of the most potential who struggle to live up to their own ideals and perfection."</p>
+      <div class="footer-cta">
+        <p>Published work</p>
+        <a href="https://muckrack.com/sydney-murphy" target="_blank">MuckRack Profile</a>
+      </div>
+      <div class="footer-cta" style="margin-top:1rem;">
+        <p>Get in touch</p>
+        <a href="contact.html">Contact Sydney</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://www.linkedin.com/in/sydney-murphy-statusbird" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      <p class="footer-bottom">&copy; 2026 Sydney Murphy. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('mobileMenu').classList.toggle('open');
+    }
+  </script>
+
+  <script src="cookies.js" defer></script>
+</body>
+</html>
