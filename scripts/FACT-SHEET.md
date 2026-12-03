@@ -6,7 +6,7 @@ then update the site, then every profile (see the Knowledge Panel Build Plan, De
 Name: Sydney Murphy
 Location: Arizona, United States
 Official website: https://www.sydney-murphy.com/
-Headshot: https://www.sydney-murphy.com/images/sydney-murphy-headshot.jpg (893 x 893, square)
+Headshot: https://www.sydney-murphy.com/images/sydney-murphy-headshot.jpg (1000 x 1000, square; source ~/Downloads/SydneyMurphyprofile.PNG, Dec 3 2026)
 
 One-line bio (76 characters):
 Founder of StatusBird. Quantitative analyst and technical founder in Arizona.
