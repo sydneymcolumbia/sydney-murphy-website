@@ -11,6 +11,9 @@ Headshot: https://www.sydney-murphy.com/images/sydney-murphy-headshot.jpg (1000 
 One-line bio (76 characters):
 Founder of StatusBird. Quantitative analyst and technical founder in Arizona.
 
+LinkedIn headline (set Dec 7 2026; reuse on other profiles that want the longer form):
+Founder & CEO at StatusBird | Builds simple, powerful tools, from store uptime monitoring to CAD design software.
+
 Short bio:
 Sydney Murphy is a technical founder and analytics leader based in Arizona. She founded StatusBird, PositionBird and BirdHouseCAD, and is Chief Marketing Officer and Head of Digital Products at Sensa Wellness. She holds an MS in Business Analytics from Carnegie Mellon and an MS in Data Journalism from Columbia.
 
