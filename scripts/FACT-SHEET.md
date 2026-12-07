@@ -18,7 +18,7 @@ Short bio:
 Sydney Murphy is a technical founder and analytics leader based in Arizona. She founded StatusBird, PositionBird and BirdHouseCAD, and is Chief Marketing Officer and Head of Digital Products at Sensa Wellness. She holds an MS in Business Analytics from Carnegie Mellon and an MS in Data Journalism from Columbia.
 
 Roles
-- StatusBird: Founder and Chief Executive, 2024 to present, https://statusbird.io/
+- StatusBird: Founder and CEO, February 2026 to present, https://statusbird.io/
 - PositionBird: Founder, 2026 to present, https://positionbird.io/
 - BirdHouseCAD: Founder, 2026 to present, https://birdhousecad.com/
 - Sensa Wellness: Chief Marketing Officer and Head of Digital Products, 2025 to present, https://sensawellness.org/
